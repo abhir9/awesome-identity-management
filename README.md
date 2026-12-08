@@ -94,6 +94,7 @@
 - [Open Identity Platform](https://github.com/OpenIdentityPlatform)
 - [Clerk](https://clerk.com/)
 - [Authentik](https://goauthentik.io/)
+- [secuveri](https://secuveri.com/)
 
 ## Contributing
 
