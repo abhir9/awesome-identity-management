@@ -94,6 +94,7 @@
 - [Open Identity Platform](https://github.com/OpenIdentityPlatform)
 - [Clerk](https://clerk.com/)
 - [Authentik](https://goauthentik.io/)
+- [trstctl](https://github.com/ctlplne/trstctl) - Manages certificates and short-lived identities for services and workloads.
 
 ## Contributing
 
